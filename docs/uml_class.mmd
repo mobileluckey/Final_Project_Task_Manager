@@ -1,0 +1,24 @@
+```mermaid
+classDiagram
+  class Task {
+    +int id
+    +str title
+    +str due_date
+    +str status
+    +str created_at
+    +str updated_at
+  }
+  class DB {
+    +init_db()
+    +get_conn()
+  }
+  class Models {
+    +create_task(title, due_date)
+    +list_tasks(status)
+    +mark_done(task_id)
+    +delete_task(task_id)
+    +summary()
+  }
+  Task <.. Models
+  Models --> DB
+```

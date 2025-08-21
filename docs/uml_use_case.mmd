@@ -1,0 +1,8 @@
+```mermaid
+graph TD
+  User((User)) -->|adds task| App[Task Manager]
+  User -->|lists tasks| App
+  User -->|marks done| App
+  User -->|deletes task| App
+  App -->|persist/read| DB[(SQLite DB)]
+```

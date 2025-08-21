@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+env/
+venv/
+*.sqlite3
+*.db
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large binaries
+*.pptx
+*.mp4
+git init
+git add
+git add .
+git commit -m 'Initial commit - Task Manager (no large binaries)
+
+# Large binaries
+*.pptx
+*.mp4

@@ -1,0 +1,2 @@
+# Standard library only for core app (sqlite3). Tests use pytest optionally.
+pytest==8.2.2

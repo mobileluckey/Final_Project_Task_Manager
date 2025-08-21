@@ -1,0 +1,14 @@
+```mermaid
+sequenceDiagram
+  participant U as User
+  participant CLI as CLI
+  participant M as Models
+  participant DB as SQLite
+
+  U->>CLI: add "Write report" --due YYYY-MM-DD
+  CLI->>M: create_task(title, due)
+  M->>DB: INSERT INTO tasks(...)
+  DB-->>M: id
+  M-->>CLI: task id
+  CLI-->>U: "Created task #id"
+```
